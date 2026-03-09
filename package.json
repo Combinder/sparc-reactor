@@ -1,0 +1,23 @@
+{
+  "name": "combinder-reactor-contracts",
+  "version": "1.0.0",
+  "description": "SPARC Reactor smart contracts for Avalanche",
+  "scripts": {
+    "compile": "hardhat compile",
+    "export-abi": "node scripts/export-abi.js",
+    "build": "npm run compile && npm run export-abi",
+    "deploy:testnet": "hardhat run scripts/deploy.js --network avalancheTestnet",
+    "deploy:mainnet": "hardhat run scripts/deploy.js --network avalancheMainnet",
+    "post-deploy": "hardhat run scripts/post-deploy.js --network avalancheTestnet"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.6",
+    "@nomicfoundation/hardhat-ethers": "^3.0.6",
+    "@nomicfoundation/hardhat-verify": "^2.1.3",
+    "@openzeppelin/contracts": "^5.0.2",
+    "chai": "^4.3.10",
+    "dotenv": "^16.3.1",
+    "ethers": "^6.9.2",
+    "hardhat": "^2.19.4"
+  }
+}
