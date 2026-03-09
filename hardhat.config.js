@@ -7,8 +7,8 @@ require("@nomicfoundation/hardhat-verify");
 module.exports = {
   etherscan: {
     apiKey: {
-      avalancheTestnet: process.env.SNOWTRACE_API_KEY || "",
-      avalancheMainnet: process.env.SNOWTRACE_API_KEY || "",
+      avalancheTestnet: process.env.SNOWTRACE_API_KEY || "placeholder",
+      avalancheMainnet: process.env.SNOWTRACE_API_KEY || "placeholder",
     },
     customChains: [
       {
